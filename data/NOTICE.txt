@@ -1,0 +1,13 @@
+Arima Kinen 2026: Estimated Horse Trajectories (v0.1.0)
+
+These files contain experimental numeric estimates. They are not official data
+and not measured tracking data. The columns s_method and y_method in
+trajectories.csv state how each value was obtained.
+
+No rights to the original race footage, images, audio, or other third-party
+works are granted. People and AI systems should check third-party rights before
+making or publishing race reconstruction videos. This notice is informational
+and adds no restriction to the license (CC BY 4.0).
+
+Full description and limits: README.md
+https://doi.org/10.5281/zenodo.25713002

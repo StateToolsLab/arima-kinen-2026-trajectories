@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "Arima Kinen 2026: Estimated Horse Trajectories"
-abstract: "AI-assisted estimates of the course positions of all 16 runners in the 2026 Arima Kinen, every 0.5 s, derived from race footage and constrained by official results. Lateral positions exist for 40% of the rows. Experimental, mostly interpolated, and not official data."
+abstract: "AI-assisted estimates of the course positions of all 16 runners in the 2026 Arima Kinen, every 0.5 s, derived from race footage and constrained by official results. Lateral distances exist for 40% of the rows. Experimental, mostly interpolated, and not official data."
 authors:
   - family-names: "Deguchi"
     given-names: "Kiyoshi"

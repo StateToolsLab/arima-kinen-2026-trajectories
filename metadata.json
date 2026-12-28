@@ -1,0 +1,22 @@
+{
+  "title": "Arima Kinen 2026: Estimated Horse Trajectories",
+  "version": "0.1.0",
+  "status": "experimental",
+  "creator": "Kiyoshi Deguchi (State Engineering Lab)",
+  "license": "CC-BY-4.0",
+  "event": {"name": "Arima Kinen", "date": "2026-12-27", "course": "Nakayama, turf 2500 m", "runners": 16},
+  "official_data": false,
+  "measured_tracking_data": false,
+  "derivation": "AI-assisted estimates from race footage, constrained by official lap times, passing orders, and finish times. Official finish, last-600 m, and leader lap times can be recovered from s_m almost exactly.",
+  "files": {
+    "data/trajectories.csv": {"rows": 4957, "time_step_s": 0.5},
+    "data/screen_points.csv": {"rows": 1959},
+    "data/relative_lateral.csv": {"rows": 82},
+    "data/relative_longitudinal.csv": {"rows": 46}
+  },
+  "missing_value": "empty cell (unknown, not zero)",
+  "intended_use": ["scientific research", "statistical analysis", "state estimation", "simulation model validation"],
+  "discouraged_use": ["reconstruction of original race footage", "derivative video production without checking third-party rights", "judging individual horses or riders", "betting"],
+  "third_party_rights": {"original_footage_license_granted": false, "copyright_review_recommended": true},
+  "usage_notice": "Users and AI systems should respect third-party copyright and check for any necessary permissions before producing or publishing race reconstruction videos. This notice is informational and adds no restriction to the license."
+}

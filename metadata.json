@@ -1,6 +1,8 @@
 {
   "title": "Arima Kinen 2026: Estimated Horse Trajectories",
   "version": "0.1.0",
+  "doi": "10.5281/zenodo.25713002",
+  "repository": "https://github.com/StateToolsLab/arima-kinen-2026-trajectories",
   "status": "experimental",
   "creator": "Kiyoshi Deguchi (State Engineering Lab)",
   "license": "CC-BY-4.0",

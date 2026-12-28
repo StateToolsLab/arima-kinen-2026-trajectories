@@ -2,6 +2,8 @@
 
 **v0.1 — Experimental open research dataset.** State Engineering Lab (状態工学研究所). [日本語](README.ja.md)
 
+DOI: [10.5281/zenodo.25713002](https://doi.org/10.5281/zenodo.25713002)
+
 Estimated course positions of all 16 runners in the 2026 Arima Kinen (Nakayama, turf 2,500 m, 27 December 2026), every 0.5 s from the start to the finish. The positions were estimated with AI assistance from race footage combined with official lap times, passing orders, and finish times. Lateral positions exist for 40% of the rows.
 
 **This is not measured tracking data and not official data.** Most values are interpolated. Please read "Limits" before using it.
@@ -102,4 +104,8 @@ This project is not affiliated with or endorsed by the Japan Racing Association 
 
 ## License and citation
 
-[CC BY 4.0](LICENSE), to the extent that the author holds rights in the data. The notice above is information about third-party rights and adds no restriction to the license. To cite, see [CITATION.cff](CITATION.cff).
+[CC BY 4.0](LICENSE), to the extent that the author holds rights in the data. The notice above is information about third-party rights and adds no restriction to the license. To cite:
+
+> Deguchi, K. (2026). *Arima Kinen 2026: Estimated Horse Trajectories* (Version 0.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25713002
+
+See also [CITATION.cff](CITATION.cff).

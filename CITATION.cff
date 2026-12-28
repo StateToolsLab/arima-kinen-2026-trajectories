@@ -9,6 +9,8 @@ authors:
     affiliation: "State Engineering Lab"
     orcid: "https://orcid.org/0009-0000-5850-9262"
 version: "0.1.0"
+doi: 10.5281/zenodo.25713002
+repository-code: "https://github.com/StateToolsLab/arima-kinen-2026-trajectories"
 license: CC-BY-4.0
 keywords:
   - horse racing
